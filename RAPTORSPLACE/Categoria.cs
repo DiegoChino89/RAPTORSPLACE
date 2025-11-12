@@ -73,5 +73,10 @@ namespace RAPTORSPLACE
             dataGridView1.DataSource = null;
             dataGridView1.DataSource = gcategoria.Listar();
         }
+
+        private void btn_Salir_Click(object sender, EventArgs e)
+        {
+            this.Close();
+        }
     }
 }

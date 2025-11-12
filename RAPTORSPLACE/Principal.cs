@@ -116,5 +116,10 @@ namespace RAPTORSPLACE
         {
 
         }
+
+        private void Btn_Cerrar_Click(object sender, EventArgs e)
+        {
+            Application.Exit();
+        }
     }
 }
